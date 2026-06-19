@@ -1,0 +1,1018 @@
+@font-face {
+    font-family: 'Manrope';
+    src: url('../Fonts/Manrope/Manrope-VariableFont_wght.ttf');
+}
+
+.exp-new-ui main{
+    min-height: 100vh;
+    background:
+        linear-gradient(180deg, rgba(22,98,147,0.85) 0%, rgba(46,48,126,0.85) 100%),
+        url('../assets/experimentA.svg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.exp-new-ui .sidebar-wrapper {
+    background: none;
+}
+
+.exp-new-ui .content_container .content_head {
+    background: none;
+}
+
+.exp-new-ui .content_container .tab_content_area {
+    background: none;
+}
+
+.exp-new-ui .sidebar {
+    background: rgba(0, 38, 62, 0.75);
+}
+
+.exp-new-ui .sidebar .tab_area .tab_area_inner .active_tab_indicator {
+    background: none;
+}
+
+.exp-new-ui .sidebar .tab_area .tab_area_inner .active_tab_indicator.active {
+    background: rgba(225, 73, 25, 1);
+}
+
+.exp-new-ui .sidebar .tab_area .tab_area_inner .single_tab {
+    color: rgba(230, 230, 230, 1);
+}
+
+.exp-new-ui .preference_page .advanced_protection .features_title h1 {
+    color: white;
+}
+
+.exp-new-ui .advanced_windows_right .features_title h1 {
+    color: white;
+}
+
+.exp-new-ui .block_categories_dashboard_div .features_title h1 {
+    color: white;
+}
+
+.exp-new-ui .dashboard_row_3 .features_title h1 {
+    color: white;
+}
+
+.exp-new-ui .dashboard_row_4 .features_title h1 {
+    color: white;;
+}
+
+.exp-new-ui .content_container .tab_content_area .tab_header .tab_header_greeting {
+    color: white;
+}
+
+.exp-new-ui .preference_page .advanced_protection .features_div .service_app_features.new_bg {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.exp-new-ui .preference_page .advanced_protection .features_div .service_app_features {
+    border: none;
+}
+
+.exp-new-ui .advanced_windows_right_tab .other_features {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.exp-new-ui .advanced_windows_right_tab .strict_mode {
+    background: linear-gradient(324.76deg, #002343 48.52%, #00558D 96.52%);
+}
+
+.exp-new-ui .strict-info-new {
+    display: block;
+}
+
+.exp-new-ui .strict-info-old {
+    display: none;
+}
+
+.exp-new-ui .features_div .independent_features .feature_box {
+    background: rgba(9, 46, 78, 0.7);
+}
+
+.exp-new-ui .preference_page .advanced_protection .features_div .other_features {
+    background: rgba(9, 46, 78, 0.7);
+}
+
+.exp-new-ui .styled_div_row_2 .feature_box {
+    background: rgba(11, 48, 79, 0.7);
+}
+
+.exp-new-ui .block_categories_items {
+    background: rgba(11, 48, 79, 0.7);
+}
+
+.exp-new-ui .bl_wl .bl_wl_area {
+    background: rgba(6, 46, 78, 0.54);
+    border: none;
+}
+
+.exp-new-ui .dashboard_community .community_card_area {
+    background: rgba(6, 46, 78, 0.25);
+}
+
+.exp-new-ui .ebooks_section.dash .ebook_item {
+    background: rgba(6, 46, 78, 0.25);
+    border: 0.3px solid rgba(255, 255, 255, 1);
+}
+
+.exp-new-ui .featureDetail .title_icon h1, .exp-new-ui .feature_box p, .exp-new-ui .featureDetail .title_icon h1, .exp-new-ui .block_categories_item_info p, .exp-new-ui .community_post_body,
+.exp-new-ui .community_post_name, .exp-new-ui .community_post_time, .exp-new-ui .ebooks_section.dash .ebook_item .ebook_item_details p, .exp-new-ui .ebooks_section.dash .ebook_item .ebook_item_details h1,
+.exp-new-ui .block_categories_item_info h1 {
+    color: white;
+}
+
+.exp-new-ui .dashboard_community .community_card_area {
+    border: 0.3px solid rgba(255, 255, 255, 1);
+}
+
+.exp-new-ui .bl_wl_area .bl_wl_area_nav .bl_nav_btn {
+    background: none;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.exp-new-ui .bl_wl_area .bl_wl_area_nav .bl_nav_btn.active {
+    background: rgba(0, 99, 164, 1);
+    color: white;
+}
+
+.exp-new-ui .dash_bl_item {
+    background: rgba(0, 35, 67, 0.3);
+}
+
+.exp-new-ui .dash_bl_item .dash_bl_left span {
+    color: white;
+}
+
+.exp-new-ui .dash_bl_item .dash_bl_delete svg {
+    fill: white;
+}
+
+.exp-new-ui .bl_wl_area .block_more {
+    background: rgba(0, 99, 164, 1);
+}
+
+.exp-new-ui .tab_header .tab_header_profile {
+    background: rgba(5, 46, 78, 0.75);
+}
+
+.exp-new-ui .new-navbar-resources {
+    display: block;
+}
+
+.exp-new-ui .old-navbar-resources {
+    display: none;
+}
+
+.exp-new-ui .new-navbar-stats {
+    display: block;
+}
+
+.exp-new-ui .old-navbar-stats {
+    display: none;
+}
+
+.exp-new-ui .old-navbar-community {
+    display: none;
+}
+
+.exp-new-ui .new-navbar-community {
+    display: block;
+}
+
+.exp-new-ui .tab_header .tab_header_profile .search_bar {
+    background: rgba(243, 243, 243, 0.2);
+}
+
+.exp-new-ui .strictModeToggleRow {
+    border: 1px solid rgba(255, 255, 255, 0.38)
+}
+
+.exp-new-ui .strictModeDiv .strictModeTop p, .exp-new-ui .strictModeToggleLabel, .exp-new-ui .streak_count_time,
+.exp-new-ui .stats_streak_container .stats_streak_container_left .stats_streak_container_left_info p {
+    color: white !important;
+}
+
+.exp-new-ui .strictModeHeader .pause_btn {
+    background: rgba(1, 163, 252, 1);
+}
+
+.exp-new-ui .block_list_info {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.exp-new-ui .variant-a {
+    display: block;
+}
+
+.exp-new-ui .old-ui {
+    display: none !important;
+}
+
+.exp-new-ui .strictTimerSection {
+    background: rgba(0, 0, 0, 0.25);
+}
+
+.exp-new-ui .dayPill {
+    background: rgba(11, 73, 125, 1);
+    border-color: white;
+    color: white;
+}
+
+.exp-new-ui .strictSetTimeBtn {
+    background: rgba(0, 35, 67, 1);
+}
+
+.exp-new-ui .stats_streak_container {
+    background: rgba(38, 105, 151, 1);
+    box-shadow: none;
+}
+
+.exp-new-ui .stats_streak_container .stats_streak_container_left {
+    gap: 15px;
+}
+
+.exp-new-ui .dayPill.active {
+    background: #E64A19;
+    border-color: #E64A19;
+    color: #fff;
+    font-weight: 600;
+}
+
+.exp-new-ui .strictBottomLeft {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.exp-new-ui .accountability_features {
+    background: none;
+}
+
+.exp-new-ui .accountability_wrapper {
+    background: none;
+}
+
+.exp-new-ui .accountability_div .accountablityOuter {
+    background: none;
+}
+
+.exp-new-ui .emailAccountability p {
+    color: white;
+}
+
+.exp-new-ui .sentenceAccountability p {
+    color: white;
+}
+
+.exp-new-ui #chooseAccountability .sentenceAccountability p {
+    color: black;
+}
+
+.exp-new-ui #chooseAccountability .featureDetail .title_icon h1 {
+    color: black;
+}
+
+.exp-new-ui .strictBottomLeft .service_feature_description {
+    color: white;
+}
+
+.exp-new-ui .stats_summary_cards {
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.exp-new-ui .card_value {
+    color: white;
+}
+
+.exp-new-ui .card_label {
+    color: white;
+}
+
+.exp-new-ui .strictBottomLeft .heading {
+    color: white;
+}
+
+.exp-new-ui .block_head {
+    border: 1px solid rgba(255, 255, 255, 0.38);
+}
+
+.exp-new-ui .block_head .block_head_title_area h2, .exp-new-ui .block_head .block_head_title_area p {
+    color: white;
+}
+
+.exp-new-ui .block_body .block_body_list_container .block_category_add_section #strictBlock, .exp-new-ui .strictBlockIcon2, .exp-new-ui #strictBlockWhite, .exp-new-ui .strictWhiteIcon2 {
+    background: rgba(0, 99, 164, 1);
+}
+
+.exp-new-ui .block_body .block_body_list_container .block_category_add_section #scheduledBlock, .exp-new-ui .scheduledBlockIcon2, .exp-new-ui #scheduledBlockWhite {
+    background: rgba(0, 64, 107, 1);
+}
+
+.exp-new-ui .block_body .block_body_list_container .block_category_add_section #temporaryBlock, .exp-new-ui .temporaryBlockIcon2, .exp-new-ui #temporaryBlockWhite {
+    background: rgba(5, 26, 46, 1);
+}
+
+.exp-new-ui .block_body .block_body_list_container .block_list_added_area ul li .block_item_name span {
+    color: white;
+}
+
+.exp-new-ui #currentWhiteItemsList li, .exp-new-ui #currentBlockedItemsList li {
+    background: rgba(120, 197, 242, 0.1);
+    border: 0.6px solid rgba(120, 197, 242, 0.6)
+}
+
+.exp-new-ui .bulk_select_trigger {
+    color: white;
+}
+
+.exp-new-ui .bulk_delete_btn {
+    color: white;
+}
+
+.exp-new-ui #scheduledBlockIcon {
+    background: rgba(0, 64, 107, 1);
+    color: white;
+}
+
+.exp-new-ui .blocklist_modal .blocklist_container {
+    background: rgba(6, 46, 78, 1);
+}
+
+.exp-new-ui .blocklist_modal .blocklist_container .blocklist_container_nav .blocklist_nav.active {
+    background: linear-gradient(90deg, #779FF2 0%, #78C5F2 100%);
+}
+
+.exp-new-ui .blocklist_modal .blocklist_container .blocklist_container_website_input .type_specific_inputs {
+    background: rgba(0, 101, 181, 0.25) !important;
+}
+
+.exp-new-ui .blocklist_container_website_input .heading {
+    color: white;
+}
+
+.exp-new-ui .recommended_p {
+    color: white;
+}
+
+.exp-new-ui .blocklist_container_website_input .recommended button {
+    color: white;
+    border: 1px solid white;
+}
+
+.exp-new-ui .time_textbox_container input {
+    color: white;
+}
+
+.exp-new-ui .blocklist_container_website_input .day_btn {
+    background: rgba(136, 136, 136, 0.15);
+    color: white;
+}
+
+.exp-new-ui .blocklist_container_website_input .day_btn.selected {
+    background-color: rgba(3, 134, 220, 1);
+    color: white;
+    border-color: white;
+}
+
+.exp-new-ui .blocklist_container_website_input .import_btn {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.exp-new-ui .import_dropdown_btn {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.exp-new-ui .blocklist_container_website_input .set_time_btn {
+    background: white;
+    color: black;
+}
+
+.exp-new-ui .set_time_btn:disabled {
+    color: white;
+    background: #909090;
+}
+
+.exp-new-ui .blocklist_container_website_input .add_website_input .add_website_textbox_container input {
+    color: white;
+}
+
+.exp-new-ui #strictBlockIcon {
+    background: rgba(0, 99, 164, 1);
+    color: white;
+}
+
+.exp-new-ui #temporaryBlockIcon {
+    background: rgba(5, 26, 46, 1);
+    color: white;
+}
+
+.exp-new-ui .productDetail h1 {
+    color: white;
+}
+
+.exp-new-ui .productDetail p {
+    color: white;
+}
+
+.exp-new-ui .allProductsDiv .productDiv {
+    background: rgba(0, 35, 67, 1);
+    border: none;
+}
+
+.exp-new-ui #blockerxMacButton, #blockerProButton, #zenzeIOSButton, #websiteBlockerIOS {
+    background: white;
+}
+
+.exp-new-ui #blockerxMacButton p, #blockerProButton p, #zenzeIOSButton p, #websiteBlockerIOS p {
+    color: black;
+}
+
+.exp-new-ui .single_tab_content .category_blocking_main .block_categories_div .block_category_box {
+    background: rgba(0, 18, 30, 0.25);
+}
+
+.exp-new-ui .block_categories_div .block_category_box .icon_and_description .title_description span {
+    color: white;
+}
+
+.exp-new-ui .block_categories_div .block_category_box .icon_and_description .title_description p {
+    color: white;
+}
+
+.exp-new-ui .block_categories_div .block_category_box .button_actions .subscribed {
+    color: white;
+}
+
+.exp-new-ui .stats_content_wrapper .stats_content_left {
+    background: rgba(0, 24, 40, 0.25);
+}
+
+.exp-new-ui .stats_activity_label {
+    color: white;
+}
+
+.exp-new-ui .stats_activity_hours #total_week_hours {
+    color: white;
+}
+
+.exp-new-ui .stats_browse_container {
+    background: rgba(0, 99, 164, 0.35);
+}
+
+.exp-new-ui .stats_browse_container ul li {
+    background: inherit;
+}
+
+.exp-new-ui .stats_browse_header h3, .exp-new-ui .stats_web_name span {
+    color: white;
+}
+
+.exp-new-ui .stats_count > span {
+    color: white;
+}
+
+.exp-new-ui .card_purple, .exp-new-ui .card_teal  {
+    border-color: white;
+}
+
+.exp-new-ui .stats_activity_card {
+    background: none;
+}
+
+.exp-new-ui .chart_day_name {
+    color: white;
+}
+
+.exp-new-ui .resources_header {
+    color: white;
+}
+
+.exp-new-ui .single_tab_content .sub_section_area {
+    border-color: rgba(255, 255, 255, 0.38);
+}
+
+.exp-new-ui .sliding_banner_div .top_right_banner {
+    background: rgba(47, 47, 47, 0.12);
+}
+
+.exp-new-ui .sliding_banner_div .top_right_banner h1, .exp-new-ui .sliding_banner_div .top_right_banner h3 {
+    color: white;
+    font-weight: 500;
+}
+
+.exp-new-ui .ebooks_section .ebook_item {
+    background: rgba(0, 35, 67, 1);
+}
+
+.exp-new-ui .ebooks_section .ebook_item .ebook_item_details .ebook_item_detail h1 {
+    color: white;
+}
+
+.exp-new-ui .youtubeBanner {
+    background: linear-gradient(90deg, #004A7B 0%, #092E4E 50%, #004A7B 100%);
+}
+
+.exp-new-ui .popup_modal .ebook_preview_popup, .exp-new-ui .popup_modal .ebook_preview_popup .button_area {
+    background: rgba(0, 35, 67, 1);
+}
+
+.exp-new-ui .popup_modal .ebook_preview_popup .ebook_preview_content .ebook_preview_heading h1 {
+    color: white;
+}
+
+.exp-new-ui .popup_modal .ebook_preview_popup .ebook_preview_content p {
+    color: rgba(216, 216, 216, 1);
+}
+
+.exp-new-ui .courseSection .course_card, .exp-new-ui .courseSection .course_card .course_info {
+    background: rgba(3, 35, 63, 1);
+}
+
+.exp-new-ui .courseSection .course_card .course_info h1 {
+    color: white;
+}
+
+.exp-new-ui .course_rating img {
+    filter: invert(1);
+}
+
+.exp-new-ui .courseSection .course_card .course_info .view_count span, .exp-new-ui .courseSection .course_card .course_info .course_detail .playlist_video_count span {
+    color: rgba(121, 121, 121, 1);
+}
+
+.exp-new-ui .video_playlist {
+    background: rgba(0, 35, 67, 1);
+}
+
+.exp-new-ui .video_playlist .video_detail {
+    background-color: rgba(0, 35, 67, 1);
+}
+
+.exp-new-ui .video_playlist .playlist_name h1 {
+    color: white;
+}
+
+.exp-new-ui #playlist_popup .course_detail .view_count span {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.exp-new-ui #playlist_popup .course_detail .playlist_video_count span {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.exp-new-ui #playlist_popup .course_content_heading {
+    color: white;
+}
+
+.exp-new-ui .video_playlist .video_detail h1 {
+    color: white;
+}
+
+.exp-new-ui .articleSection .article_card {
+    background: rgba(3, 35, 63, 1);
+    justify-content: start;
+}
+
+.exp-new-ui .articleSection .article_card .article_info h1 {
+    color: white;
+}
+
+.exp-new-ui .articleSection .article_card .article_info .view_count span {
+    color: rgba(121, 121, 121, 1);
+}
+
+.exp-new-ui .each_premium_plan .each_premium_plan_inner {
+    background: rgba(0, 35, 67, 1);
+}
+
+.exp-new-ui .each_premium_plan .each_premium_plan_inner {
+    border-color: 5px solid rgba(255, 97, 97, 0.15);
+}
+
+.exp-new-ui .lifetime_plan .each_premium_plan_inner {
+    border-color: rgba(230, 74, 25, 1);
+}
+
+.exp-new-ui .each_premium_plan .each_premium_plan_inner .plan_card_head h3 {
+    color: white;
+}
+
+.exp-new-ui .each_premium_plan .each_premium_plan_inner .plan_amount {
+    color: rgba(200, 200, 200, 1);
+}
+
+.exp-new-ui #lifetimeAmnt
+{
+    color: rgba(255, 255, 255, 1) !important;
+}
+
+.exp-new-ui .each_premium_plan .each_premium_plan_inner .plan_info {
+    color: white;
+}
+
+.exp-new-ui #developingLifetimeSavings, .exp-new-ui #developedLifetimeSavings {
+    color: rgba(255, 61, 0, 1) !important;
+}
+
+.exp-new-ui .each_premium_plan .each_premium_plan_inner .get_plan_btn button {
+    background: inherit;
+    color: white;
+    background: none;
+    border-color: white;
+}
+
+.exp-new-ui .lifetime_plan .each_premium_plan_inner .get_plan_btn button
+{
+    color: #ffffff;
+    background-color: #e64a19;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.exp-new-ui .features_container .each_feature {
+    background: rgba(0, 0, 0, 0.4);
+    border: 0.6px solid rgba(255, 255, 255, 0.5)
+}
+
+.exp-new-ui .features_container .each_feature .each_feature_heading {
+    color: white;
+}
+
+.exp-new-ui .features_container .each_feature .each_feature_description {
+    color: white;
+}
+
+.exp-new-ui .premium_features_heading {
+    color: white;
+}
+
+.exp-new-ui .improvement_main_outer .improvement_main_inner .improvement_container .each_improvement {
+    background: rgba(0, 0, 0, 0.25);
+    border: 3px solid rgba(120, 197, 242, 0.2)
+}
+
+.exp-new-ui .improvement_main_outer .improvement_main_inner .improvement_container .each_improvement .improvement_header h4 {
+    color: white;
+}
+
+.exp-new-ui .improvement_main_outer .improvement_main_inner .improvement_container .each_improvement .improvement_body .body_text{
+    color: white;
+}
+
+.exp-new-ui .testimonials_section {
+    background: inherit;
+}
+
+.exp-new-ui .testimonials_section * {
+    font-family: 'Manrope', sans-serif;
+}
+
+.exp-new-ui .testimonials_subtitle {
+    color: rgba(208, 208, 208, 1);
+}
+
+.exp-new-ui .testimonials_heading {
+    color: white;
+}
+
+.exp-new-ui .each_testimonial_card {
+    background: rgba(0, 35, 67, 1);
+}
+
+.exp-new-ui .testimonial_text_new {
+    color: white;
+}
+
+.exp-new-ui .each_testimonial_card::before {
+    border-top-color: rgba(0, 35, 67, 1);
+}
+
+.exp-new-ui .testimonial_author p {
+    color: white;
+}
+
+.exp-new-ui .desktop_app_promo_section {
+    background: linear-gradient(90deg, #002343 0%, #0063A4 50%, #002343 100%);
+}
+
+.exp-new-ui .premium_head h1 {
+    color: white;
+}
+
+.exp-new-ui #blockProfileToggle, .exp-new-ui #blockEmulatorsToggle, .exp-new-ui #blockGuestModeToggle, 
+.exp-new-ui #vpnFilterToggle, .exp-new-ui #blockIncognitoToggle, .exp-new-ui .new_bg .feature_switch .feature_switch_outer .feature_switch_inner {
+   background: rgba(38, 105, 151, 1); 
+}
+
+.exp-new-ui .advanced_windows_right_tab .other_features .featureDetail .feature_switch .feature_switch_outer {
+    background: white;
+}
+
+.exp-new-ui .advanced_windows_right_tab .other_features .feature_switch .feature_switch_outer .feature_switch_inner {
+    background: rgba(38, 105, 151, 1);
+}
+
+.exp-new-ui .advanced_windows_right_tab .strict_mode .strict_dashboard_toggle_outer {
+    background: white;
+}
+
+.exp-new-ui .advanced_windows_right_tab .strict_mode .strict_dashboard_toggle_inner {
+    background: rgba(38, 105, 151, 1);
+}
+
+.exp-new-ui .dashboard_row_2 .featureDetail .feature_switch .feature_switch_outer {
+    background: white;
+}
+
+.exp-new-ui .dashboard_row_2 .feature_switch .feature_switch_outer .feature_switch_inner {
+    background: rgba(38, 105, 151, 1);
+}
+
+.exp-new-ui .strictMainSwitch {
+    background: white;
+}
+
+.exp-new-ui .strictMainSwitch .feature_switch_inner {
+    background: rgba(38, 105, 151, 1);
+}
+
+.exp-new-ui .accountabilityInner .feature_switch .feature_switch_outer .feature_switch_inner {
+    background: rgba(38, 105, 151, 1);
+}
+
+.exp-new-ui .accountabilityInner .featureDetail .feature_switch .feature_switch_outer {
+    background: white;
+}
+
+.exp-new-ui .dailyReportDiv .feature_switch .feature_switch_outer .feature_switch_inner {
+    background: rgba(38, 105, 151, 1);
+}
+
+.exp-new-ui .dailyReportDiv .featureDetail .feature_switch .feature_switch_outer {
+    background: white;
+}
+
+.exp-new-ui .dash4_mac_promo {
+    background: linear-gradient(90deg, #FF4000 0%, #FF9900 50%, #FF3D00 100%);
+}
+
+.exp-new-ui .advanced_windows_right_banner.mac  {
+    background: linear-gradient(92.66deg, #02449C 0%, rgba(0, 99, 164, 0) 74.23%);
+    padding: 0;
+}
+
+.exp-new-ui .advanced_windows_right_banner_info {
+    padding: 2%;
+}
+
+.exp-new-ui .advanced_windows_right_banner.mac img {
+    height: 100%;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+.exp-new-ui .strict_promo {
+    background: rgba(32, 106, 249, 1);
+}
+
+.exp-new-ui .block_categories_items img {
+    height: 30px;
+    width: 30px;
+}
+
+.exp-new-ui .strict-bg-toggle {
+    position: absolute;
+}
+
+.exp-new-ui .community_post_actions {
+    border-color: rgba(255, 255, 255, 0.25);
+}
+
+.exp-new-ui .community_action_btn {
+    background: none;
+}
+
+.exp-new-ui .features_container .each_feature .each_feature_img_area img {
+    width: 40px;
+}
+
+.exp-new-ui .block_body .block_body_list_container .block_list_added_area .noItemsArea img {
+    opacity: 0.5;
+}
+
+.exp-new-ui .import_dropdown button {
+    color: white;
+}
+
+.exp-new-ui .import_dropdown.open {
+    background: rgba(0, 101, 181, 0.25) !important;
+    color: white !important;
+}
+
+.exp-new-ui .import_dropdown button:hover {
+    background: rgba(0, 101, 181, 0.25);
+}
+
+.exp-new-ui .website_item .website_item_left {
+    color: white;
+}
+
+.exp-new-ui .strictTimerSection {
+    border: none;
+}
+
+.exp-new-ui .dayPill {
+    height: 50px;
+}
+
+.exp-new-ui .productButtons button {
+    margin-top: 0;
+}
+
+.exp-new-ui .block_categories_div .block_category_box .icon_and_description .title_description p  {
+    font-weight: 400;
+}
+
+.exp-new-ui .block_categories_div .block_category_box .button_actions span {
+    color: white;
+}
+
+.exp-new-ui .block_categories_div .block_category_box .button_actions .get_plan_now {
+    border: none;
+    color: white;
+    background-color: rgba(230, 74, 25, 1);
+}
+
+.exp-new-ui .courseSection .course_card  {
+    border-radius: 20px;
+}
+
+.exp-new-ui .courseSection .course_card .course_display img {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.exp-new-ui .courseSection .course_card .course_display {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.exp-new-ui .articleSection .article_card .article_info {
+    background-color: rgba(3, 35, 63, 1);
+}
+
+.exp-new-ui .articleSection .article_card {
+    border-radius: 20px;
+}
+
+.exp-new-ui .articleSection .article_card .article_display img {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.exp-new-ui .articleSection .article_card .article_display {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.exp-new-ui .chart_day_label {
+    width: 50px;
+}
+
+.exp-new-ui .chart_day_label {
+    width: 40px;
+}
+
+.exp-new-ui .stats_streak_container {
+    padding: 4%;
+}
+
+.exp-new-ui .stats_streak_container .stats_streak_container_left .stats_streak_container_left_info p {
+    font-size: 17px;
+}
+
+.exp-new-ui .streak_count_time {
+    font-size: 17px;
+}
+
+.exp-new-ui #stats_relapse .stats_relapse_button #relapse, .exp-new-ui #relapse2 {
+    font-size: 17px;
+}
+
+.exp-new-ui .website_item {
+    border-color: rgba(83, 83, 83, 1);
+    padding: 12px;
+    font-size: 15px;
+}
+
+.exp-new-ui .stats_chart_container::-webkit-scrollbar-track {
+    background: rgba(217, 217, 217, 1);
+    border-radius: 4px;
+}
+
+.exp-new-ui .stats_chart_container::-webkit-scrollbar-thumb {
+    background: rgba(119, 159, 242, 1);
+    border-radius: 4px;
+}
+
+.exp-new-ui .sidebar .tab_area::-webkit-scrollbar-thumb {
+    background: rgba(119, 159, 242, 1);
+    border-radius: 4px;
+}
+
+/* Firefox */
+.exp-new-ui .sidebar .tab_area {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(119, 159, 242, 1) transparent;
+}
+
+.exp-new-ui .bulk_select_left .bulk_select_all_label {
+    color: white;
+}
+
+.exp-new-ui .block_item_checkbox input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 22px;
+    height: 22px;
+    border: 2px solid #ffffff;
+    border-radius: 6px;
+    background: transparent;
+    cursor: pointer;
+    position: relative;
+    flex-shrink: 0;
+    transition: background 0.15s, border-color 0.15s;
+}
+
+.exp-new-ui .block_item_checkbox input[type="checkbox"]:checked {
+    background: none;
+    border-color: #ffffff;
+}
+
+.exp-new-ui .block_item_checkbox input[type="checkbox"]:checked::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 5px;
+    height: 10px;
+    border: solid #ffffff;
+    border-width: 0 2px 2px 0;
+    transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.exp-new-ui .bulk_select_left .bulk_selected_count {
+    color: white;
+}
+
+.exp-new-ui .bulk_cancel_btn {
+    color: white;
+}
+
+#selectAllBlockCheck,
+#selectAllWhiteCheck {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 22px;
+    height: 22px;
+    border: 2px solid #ffffff;
+    border-radius: 6px;
+    background: transparent;
+    cursor: pointer;
+    position: relative;
+    flex-shrink: 0;
+    transition: background 0.15s, border-color 0.15s;
+}
+
+#selectAllBlockCheck:checked,
+#selectAllWhiteCheck:checked {
+    background: none;
+    border-color: #ffffff;
+}
+
+#selectAllBlockCheck:checked::after,
+#selectAllWhiteCheck:checked::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 5px;
+    height: 10px;
+    border: solid #ffffff;
+    border-width: 0 2px 2px 0;
+    transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.exp-new-ui .coins_benefits {
+    color: white;
+}
+
+.exp-new-ui .coins_benefits_heading, .exp-new-ui .coins_upcoming_heading {
+    color: white;
+}
